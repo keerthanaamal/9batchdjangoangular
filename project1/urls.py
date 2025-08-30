@@ -22,6 +22,7 @@ urlpatterns = [
     path('admin/', admin.site.urls),
     path('task',views.task_page,name="task_page"),
     path('task_view/',views.task_view,name="task_view"),
+    # path('task_create/',views.task_create,name="task_create"),
     path('task_delete/<int:task_id>', views.task_delete, name='task_delete'), 
     path('task_update/<int:task_id>', views.task_update, name='task_update'), 
 

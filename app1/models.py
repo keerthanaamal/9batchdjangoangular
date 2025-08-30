@@ -5,3 +5,4 @@ class Student(models.Model):
     name=models.CharField(max_length=30)
     address=models.CharField(max_length=100)
     fee=models.IntegerField()
+ 

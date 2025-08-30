@@ -5,3 +5,5 @@ class studentserializer(serializers.ModelSerializer):
     class Meta: 
         model = Student 
         fields ='__all__'
+
+# pip install djangorestframework
